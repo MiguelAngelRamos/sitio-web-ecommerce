@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login · Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo.svg" alt="Logo" width="28" height="28">
+          <span class="fw-semibold">Store</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="products.html">Productos</a></li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="cart.html">Carrito <span class="badge text-bg-primary" id="mini-cart-count">0</span></a></li>
+            <li class="nav-item"><a class="btn btn-outline-primary ms-lg-2" href="login.html" id="login-btn">Login</a></li>
+            <li class="nav-item dropdown d-none" id="user-menu">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" id="user-name">Cuenta</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="checkout.html">Checkout</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><button class="dropdown-item" id="logout-btn">Cerrar sesión</button></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-fill min-vh-100">
+    
+<section class="container py-5" style="max-width: 520px;">
+  <h1 class="h4 text-center">Iniciar sesión</h1>
+  <form class="card mt-3 needs-validation" id="login-form" novalidate>
+    <div class="card-body">
+      <div class="mb-3">
+        <label for="username" class="form-label">Usuario</label>
+        <input type="text" id="username" class="form-control" required/>
+        <div class="invalid-feedback">Es requerido.</div>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input type="password" id="password" class="form-control" required/>
+        <div class="invalid-feedback">Es requerida.</div>
+      </div>
+      <button class="btn btn-primary w-100" type="submit">Entrar</button>
+      <div class="form-text mt-2">Demo con DummyJSON. No uses credenciales reales.</div>
+    </div>
+  </form>
+</section>
+
+  </main>
+  <footer class="border-top py-4 bg-light-subtle">
+    <div class="container small text-muted d-flex flex-wrap justify-content-between">
+      <span>© Login • Demo educativa</span>
+      <span><a class="link-secondary" href="https://dummyjson.com/" target="_blank" rel="noopener">DummyJSON</a> · Bootstrap 5</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/ui/components.js"></script>
+  <script type='module' src='js/pages/login.js'></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+:root{
+  --brand:#4f46e5;
+  --brand-2:#22c55e;
+  --ink:#0f172a;
+  --muted:#6b7280;
+  --bg-hero: linear-gradient(135deg, var(--brand), #7c3aed);
+}
+body{ color:var(--ink); }
+.bg-hero{ background: var(--bg-hero); }
+.card-product .price{ font-weight:600; }
+.card-product .title{ min-height:3.2rem; }
+.badge-category{ text-transform:capitalize; }
+footer a{ text-decoration:none; }
