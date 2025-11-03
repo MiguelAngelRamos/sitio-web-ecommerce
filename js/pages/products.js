@@ -11,8 +11,15 @@ const search = document.getElementById('search');
 let state = { q:'', category:'', limit:12, skip:0 };
 
 async function loadCategories(){
-  const cats = await getCategories();
-  selCategory.innerHTML = '<option value="">Todas</option>' + cats.map(c => `<option value="${c}">${c}</option>`).join('');
+  const cats = await getCategories() || [];
+
+  selCategory.innerHTML =
+    '<option value="">Todas</option>' +
+    cats.map(c => {
+      const value = typeof c === 'string' ? c : (c && (c.slug || c.name) ? (c.slug || c.name) : '');
+      const label = typeof c === 'string' ? c : (c && (c.name || c.slug) ? (c.name || c.slug) : '');
+      return `<option value="${value}">${label}</option>`;
+    }).join('');
 }
 
 async function fetchAndRender(){
